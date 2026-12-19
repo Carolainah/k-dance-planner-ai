@@ -1,3 +1,5 @@
+<img width="498" height="280" alt="image" src="https://github.com/user-attachments/assets/45065088-33ac-46ab-8d47-5e2f2ed62d9a" />
+
 # K-Dance Planner AI en código
 
 Proyecto 4 · Unidad 4 · Tema 4.4 — Ana Carolina Vallarino · Tutor: Omar Valencia
