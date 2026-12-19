@@ -34,4 +34,4 @@ PROYECTO = {
 }
 
 # Completar después de crear el repositorio público (o privado con lectura para el tutor).
-ENLACE_REPO = "https://github.com/TU-USUARIO/TU-REPOSITORIO"
+ENLACE_REPO = "https://github.com/Carolainah/k-dance-planner-ai"
