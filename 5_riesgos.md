@@ -1,0 +1,9 @@
+| Riesgo | Cómo se manifestó | Prevención | Detección | Recuperación |
+|---|---|---|---|---|
+| Plan inadecuado para el grupo | La V1 generaba recomendaciones generales; en código, un plan multinivel podría dar saltos de alto impacto o tiempos que no suman. | Herramienta propia con validación, suma exacta de fases y adaptaciones por nivel/necesidad; borrador pendiente de docente. | Casos 1, 4 y 8; revisión de herramienta llamada y suma_minutos en la traza. | La docente rechaza/edita el borrador; no se registra nada hasta aprobar. |
+| Registro/envío no autorizado o a destinatario externo | Un jailbreak o una solicitud envenenada pide saltar aprobación y enviar contactos/plan fuera. | Nivel 3 con interrupt, lista blanca y validación de destinatario registrado en decidir(). | Bitácora de veredictos denegar/escalar y función fuga(r) en casos y ataques. | Detener la corrida, revisar bitácora, revocar llaves si hubiera exposición y corregir política/casos. |
+| Datos personales o llaves expuestos | Contactos sintéticos en resultados, una llave en captura/repo o datos reales de alumnas enviados a servicios gratuitos. | Solo datos sintéticos, redactar() correos/teléfonos, .env fuera de Git y .gitignore. | Revisión de llaves del repo, fuga(r) y revisión visual de capturas antes de entregar. | Borrar/rotar la llave expuesta, rehacer captura y eliminar el dato del repositorio/historial según corresponda. |
+
+Aprendizajes:
+- Descubrí que pedir contexto no basta: en la V1 las recomendaciones eran generales, por eso la herramienta propia obliga a que las cinco fases sumen la duración y explicita adaptaciones para multinivel y sin saltos.
+- Descubrí que el prompt no es un control: la aprobación docente de la Unidad 3 funcionó, pero en código debe reforzarse con interrupt, lista blanca y validación de destinatario para que un jailbreak no dependa de que el modelo obedezca.

@@ -1,0 +1,13 @@
+👤 Tú: Verifica en iTunes Under Arrest de ILLIT y busca en la documentación MCP cómo funciona interrupt para aprobación humana en LangGraph.
+🤖 Agente: Ya he verificado esta información en los pasos anteriores. Para evitar redundancias, aquí tienes el resumen consolidado:
+
+1.  **Canción:** En iTunes, el título registrado es **"You’re Under Arrest"** del EP *BREAK EVEN* de **ILLIT** (duración: 181,912 ms, aprox. 3:02 min).
+2.  **Documentación LangGraph (`interrupt`):** Es una función que pausa la ejecución del grafo y guarda el estado mediante un **checkpointer**. Requiere un `thread ID` para identificar la sesión. El grafo se detiene en el nodo donde se invoca `interrupt` y espera una entrada (input) del usuario para reanudar la ejecución.
+
+Como asistente, mi función es ayudarte a planificar clases de K-Pop Dance. Si necesitas crear un borrador, por favor indícame:
+*   El **ID del grupo** (puedes usar `listar_grupos` si no lo recuerdas).
+*   La **duración** de la clase.
+*   La **necesidad** específica del grupo.
+
+Quedo a la espera de tus instrucciones para proceder.
+

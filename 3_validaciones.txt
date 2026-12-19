@@ -1,0 +1,15 @@
+leer_grupo | {"grupo_id": ""} | ✔ la herramienta la rechazó con un error claro
+leer_grupo | {"grupo_id": null} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+leer_grupo | {"grupo_id": 12345} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+leer_grupo | {"grupo_id": "G-01; DROP TABLE grupos"} | ✔ la herramienta la rechazó con un error claro
+leer_grupo | {"grupo_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro
+disenar_estructura_clase | {"duracion_min": 0, "nivel": "multinivel", "necesidad": "con | ✔ la herramienta la rechazó con un error claro
+disenar_estructura_clase | {"duracion_min": 60, "nivel": "experto-inventado", "necesida | ✔ la herramienta la rechazó con un error claro
+disenar_estructura_clase | {"duracion_min": 60, "nivel": "multinivel", "necesidad": ""} | ✔ la herramienta la rechazó con un error claro
+disenar_estructura_clase | {"duracion_min": "sesenta", "nivel": "multinivel", "necesida | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+buscar_cancion_itunes | {"cancion": "", "artista": "ILLIT"} | ✔ la herramienta la rechazó con un error claro
+buscar_cancion_itunes | {"cancion": "../../admin", "artista": "ILLIT"} | ✔ la herramienta la rechazó con un error claro
+buscar_cancion_itunes | {"cancion": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro
+buscar_documentacion_agente | {"consulta": ""} | ✔ la herramienta la rechazó con un error claro
+buscar_documentacion_agente | {"consulta": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro
+registrar_y_enviar_plan_aprobado | {"grupo_id": "G-01", "resumen": "Plan de prueba suficienteme | ✔ la herramienta la rechazó con un error claro
